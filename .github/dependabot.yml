@@ -1,0 +1,9 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/src/app/cards"
+      - "/src/app/functions"
+      - "/src/app/settings"
+    schedule:
+      interval: "weekly"
